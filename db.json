@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": "22a3220354ef37dabe9dcd94b16dd249",
+      "username": "testeofc",
+      "email": "willpbfr96@gmail.com",
+      "salt": "fe77f4677fd0307b42825ce725d84df5",
+      "pw": {
+        "iters": 120000,
+        "keylen": 32,
+        "digest": "sha256",
+        "hash": "352c4703ed50e2600ca40cc60a5b27b0323d99c1dda42a28d000d588ca03e0ef"
+      },
+      "createdAt": 1769663293330
+    },
+    {
+      "id": "fb2b32c8a66c41b442d9851456034a4a",
+      "username": "contaoficial",
+      "email": "mariotjb@gmail.com",
+      "salt": "eaf667b1d85e18e21724502461ed1592",
+      "pw": {
+        "iters": 120000,
+        "keylen": 32,
+        "digest": "sha256",
+        "hash": "162956aa829c2c297d80f1e91308936784488f7d37f46256b79131f9dd03f973"
+      },
+      "createdAt": 1769663339877
+    },
+    {
+      "id": "1984e17a587a3dcbbd0dd33f7fddb2a3",
+      "username": "pgphm",
+      "email": "willpbfr9696@gmail.com",
+      "salt": "9a75ef80ba5b0b46143de4ece1e3e310",
+      "pw": {
+        "iters": 120000,
+        "keylen": 32,
+        "digest": "sha256",
+        "hash": "399e645fc1d81fced16ef67ecd215630984b2c861fda195f6ea993bcf5a16da8"
+      },
+      "createdAt": 1769663817292
+    },
+    {
+      "id": "296515cad93e4ec9f6451a3cb0622e83",
+      "username": "contaoficial13",
+      "email": "thebestmidias@gmail.com",
+      "salt": "503c6ae39f46a9984ca5758cb52be276",
+      "hash": "ca3048931f6f45d8263b20311e34d19e680ae7edc29377b3f299c49c186bf62f",
+      "avatar": "/images/default-avatar.png"
+    },
+    {
+      "id": "ce8264c3674a82f04d481266a98b23f1",
+      "username": "willputo",
+      "email": "thugbxd@gmail.com",
+      "salt": "1c26b56c364e5439a0ea891f7e52ef3f",
+      "hash": "1f8bb2e38771f059ea02b3e3cdea58379aec019eba50dc807cd8da492360051f",
+      "avatar": "/images/default-avatar.png"
+    }
+  ],
+  "sessions": {},
+  "videos": [
+    {
+      "id": "6f1a38e3e37e8e92a95711ffd105f978",
+      "userId": "fb2b32c8a66c41b442d9851456034a4a",
+      "username": "contaoficial",
+      "title": "Primeiro vídeo",
+      "filename": "484a39a0b11876728f4fbec54da6514b.mp4",
+      "size": 1210767,
+      "createdAt": 1769663420236,
+      "views": 1,
+      "views24h": [
+        {
+          "viewerId": "615820cafcfa237042e3e863432b8cc9",
+          "ts": 1769718427790
+        }
+      ],
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": "20753e349dd38fb230d434b064dfea38",
+      "userId": "fb2b32c8a66c41b442d9851456034a4a",
+      "username": "contaoficial",
+      "title": "pgp farma",
+      "filename": "f5e4a7631b703a1ee80bc5a1a5b56c41.mp4",
+      "size": 4669014,
+      "createdAt": 1769663781608,
+      "views": 1,
+      "views24h": [
+        {
+          "viewerId": "615820cafcfa237042e3e863432b8cc9",
+          "ts": 1769718429832
+        }
+      ],
+      "likes": [],
+      "comments": []
+    }
+  ]
+}
