@@ -70,7 +70,6 @@ function bunnyPublicUrl(cfg, remotePath) {
 // NOTE: Captcha foi removido para a etapa "auth simples".
 
 const app = express();
-const PORT = 3000;
 
 // =====================
 // Admin Panel Login (separado do sistema de usuários)
