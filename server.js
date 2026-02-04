@@ -784,7 +784,13 @@ app.use(express.static(__dirname)); // serve root (index.html, /pages, /css, /js
 app.use('/uploads', express.static(UPLOAD_DIR));
 
 // Root route (some setups need this explicitly)
-app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'index.html')));
+app.get('/', (req, res) => {
+  res.status(200).json({
+    ok: true,
+    service: 'erome-like-backend',
+    status: 'running'
+  });
+});
 
 
 // =====================
@@ -2968,9 +2974,12 @@ app.use((err, req, res, next) => {
 // =====================
 // START SERVER
 // =====================
+const PORT = process.env.PORT || 3000;
+
 app.listen(PORT, () => {
-  console.log(`Servidor rodando em http://localhost:${PORT}`);
+  console.log('Servidor rodando na porta', PORT);
 });
+
 function getFingerprintId(req) {
   const cookies = parseCookies(req);
   return cookies.fid || null;
